@@ -2,6 +2,8 @@
 
 Plain GPT turns over-formatted ChatGPT output into natural paragraphs. It removes decorative headings, bullet markers, forced line breaks, common filler phrases, and inline Markdown while preserving the actual words and fenced code blocks.
 
+![GPT Output to Plain Text](assets/plain-gpt-x-preview.png)
+
 ## Run locally
 
 ```bash
